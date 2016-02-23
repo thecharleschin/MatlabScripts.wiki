@@ -6,14 +6,14 @@ Repository for the matlab scripts developed by Charles Chin during the time work
 
 ## Spatial Gillespie, 2 state model comparison
 ### Current TODO
--Generate autocorrelation traces to compare the different 2 state models
--Plot autocorrelations together
--revise draft paper
+- Generate autocorrelation traces to compare the different 2 state models
+- Plot autocorrelations together
+- revise draft paper
 
 ## Ribosome Binding Model
 ### Current TODO
--Parameter sweep the rebinding model to see what can cause stronger coupling
+- Parameter sweep the rebinding model to see what can cause stronger coupling
 
 ## mRNA Transport Model
 ### Current TODO
--Wait on Mike to look through previous results
+- Wait on Mike to look through previous results
