@@ -12,6 +12,9 @@ Repository for the matlab scripts developed by Charles Chin during the time work
 
 ## Ribosome Binding Model
 ### Current TODO
+- Introduce protein synthesis with synthesis decay into transient model
+- Introduce protein synthesis with protein decay into steady state model
+- Introduce protein synthesis with protein decay into steady state model with rebinding.
 - Parameter sweep the rebinding model to see what can cause stronger coupling
 
 ## mRNA Transport Model
