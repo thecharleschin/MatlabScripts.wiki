@@ -12,7 +12,7 @@ Repository for the matlab scripts developed by Charles Chin during the time work
 - <strike> Generate autocorrelation traces to compare the different 2 state models </strike>
 - <strike> Plot autocorrelations together</strike>
 
-## Ribosome Binding Model
+## [Ribosome Binding Model](https://github.com/thecharleschin/MatlabScripts/wiki/Ribosome-Binding-Model)
 ### Current TODO
 - Verify new model with power relationship with mRNA at protein production
 - <strike> Introduce protein synthesis with synthesis decay into transient model </strike> 
