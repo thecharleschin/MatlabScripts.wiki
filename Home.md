@@ -14,6 +14,7 @@ Repository for the matlab scripts developed by Charles Chin during the time work
 
 ## Ribosome Binding Model
 ### Current TODO
+- Verify new model with power relationship with mRNA at protein production
 - <strike> Introduce protein synthesis with synthesis decay into transient model </strike> 
 - <strike> Introduce protein synthesis with protein decay into steady state model </strike> 
 - <strike> Introduce protein synthesis with protein decay into steady state model with rebinding.</strike> 
