@@ -6,17 +6,23 @@ Repository for the matlab scripts developed by Charles Chin during the time work
 
 ## Spatial Gillespie, 2 state model comparison
 ### Current TODO
-- Generate autocorrelation traces to compare the different 2 state models
-- Plot autocorrelations together
-- revise draft paper
+
+- revise draft paper (second iteration)
+- revise figures
+- <strike> Generate autocorrelation traces to compare the different 2 state models </strike>
+- <strike> Plot autocorrelations together</strike>
 
 ## Ribosome Binding Model
 ### Current TODO
-- Introduce protein synthesis with synthesis decay into transient model
-- Introduce protein synthesis with protein decay into steady state model
-- Introduce protein synthesis with protein decay into steady state model with rebinding.
-- Parameter sweep the rebinding model to see what can cause stronger coupling
+- <strike> Introduce protein synthesis with synthesis decay into transient model </strike> 
+- <strike> Introduce protein synthesis with protein decay into steady state model </strike> 
+- <strike> Introduce protein synthesis with protein decay into steady state model with rebinding.</strike> 
+- <strike> Parameter sweep the rebinding model to see what can cause stronger coupling</strike> 
 
 ## mRNA Transport Model
 ### Current TODO
-- Wait on Mike to look through previous results
+- <strike> Wait on Mike to look through previous results</strike> 
+
+## HIV Splice and Transport Model
+### Current TODO
+- Look at experimental data from Mike when he sends it.
