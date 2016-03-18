@@ -27,3 +27,11 @@ Repository for the matlab scripts developed by Charles Chin during the time work
 ## HIV Splice and Transport Model
 ### Current TODO
 - Look at experimental data from Mike when he sends it.
+
+# Finished Projects
+
+## Spatial Gillespie Model
+
+## Bucket Analysis
+
+## Combinations of Buckets Analysis
