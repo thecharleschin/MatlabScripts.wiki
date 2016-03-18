@@ -17,3 +17,10 @@ Same as above, but the simulation is done at steady state. As such, tspan is muc
 Matlab file - [GillespieRibosomeSSRebind.m](https://github.com/thecharleschin/MatlabScripts/blob/master/GillespieRibosomeSSRebind.m)
 
 Same as above, but the model includes a rebinding term where Ribosomes recently unbound from decayed mRNAs have a chance to rebind to local mRNA molecules. When an mRNA molecule decays, the ribosomes which were bound to that molecule are placed into a local pool. This local pool is unique to each individual gene, such that mRNA produced from a particular gene place ribosomes into their particular local pool. Ribosomes in the local pool have a chance of returning to the shared ribosome pool and a chance to rebind to another mRNA produced from the gene.
+
+##Local Ribosome with Bound Pool
+
+## Local ribosome with only one bound ribosome pool
+Matlab file - [GillespieSingleRebindPool.m](https://github.com/thecharleschin/MatlabScripts/blob/master/GillespieSingleRebindPool.m)
+
+A simplification of the above model, where all the multigene functionality have been removed, and only a single gene bursts on and off. Additionally, Ribosomes occupy one of two states, an unbound, global state, and a bound state. The rate of entering the bound state is a function of the number of mRNA produced by the system. Additionally, the rate of protein production is a function of the bound ribosome population as well as the number of mRNA. The mRNA dependence also have a power relationship associated with it, as an attempt to increase in the relationship between the mRNA burst size and the protein burst size.
