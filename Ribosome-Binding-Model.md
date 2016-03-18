@@ -19,6 +19,11 @@ Matlab file - [GillespieRibosomeSSRebind.m](https://github.com/thecharleschin/Ma
 Same as above, but the model includes a rebinding term where Ribosomes recently unbound from decayed mRNAs have a chance to rebind to local mRNA molecules. When an mRNA molecule decays, the ribosomes which were bound to that molecule are placed into a local pool. This local pool is unique to each individual gene, such that mRNA produced from a particular gene place ribosomes into their particular local pool. Ribosomes in the local pool have a chance of returning to the shared ribosome pool and a chance to rebind to another mRNA produced from the gene.
 
 ##Local Ribosome with Bound Pool
+Matlab file - [GillespieSingleBoundRPool.m](https://github.com/thecharleschin/MatlabScripts/blob/master/GillespieSingleBoundRPool.m)
+
+A change from the previous model, such that ribosomes can occupy one of three pools, a global pool, a free pool (near ribosomes but not bound), and a bound pool. mRNA only affects the movement of ribosomes into the bound pool. protein production is a function of bound ribosomes.
+### Note
+This model does not show the effects desired (relationship between transcriptional and translational burst size)
 
 ## Local ribosome with only one bound ribosome pool
 Matlab file - [GillespieSingleRebindPool.m](https://github.com/thecharleschin/MatlabScripts/blob/master/GillespieSingleRebindPool.m)
