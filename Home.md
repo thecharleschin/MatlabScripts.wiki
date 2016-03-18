@@ -20,7 +20,7 @@ Repository for the matlab scripts developed by Charles Chin during the time work
 - <strike> Introduce protein synthesis with protein decay into steady state model with rebinding.</strike> 
 - <strike> Parameter sweep the rebinding model to see what can cause stronger coupling</strike> 
 
-## mRNA Transport Model
+## [mRNA Transport Model](https://github.com/thecharleschin/MatlabScripts/wiki/mRNA-Transport-Model)
 ### Current TODO
 - <strike> Wait on Mike to look through previous results</strike> 
 
